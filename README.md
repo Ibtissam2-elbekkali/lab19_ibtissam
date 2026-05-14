@@ -1,4 +1,5 @@
-README — Room MVVM Notes App (Ibtissam Edition)
+README — Room MVVM Notes App
+
 Présentation
 
 Cette application Android est une petite application de gestion de notes développée en Java avec l’architecture MVVM et Room Database.
